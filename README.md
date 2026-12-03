@@ -1,3 +1,7 @@
+[![make.fun · u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91](https://make.fun/badge/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91.svg)](https://make.fun/bounty/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91)
+[![rank](https://make.fun/badge/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91/jxjxjsj857-alt/cat-one-star-review/rank.svg)](https://make.fun/bounty/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91)
+[![reward](https://make.fun/badge/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91/jxjxjsj857-alt/cat-one-star-review/reward.svg)](https://make.fun/bounty/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91)
+
 # One-Star Review, Written by the Cat
 
 A [make.fun](https://make.fun) bounty entry
@@ -8,8 +12,8 @@ A [make.fun](https://make.fun) bounty entry
 `main.ts` writes one short one-star review, in the voice of a house cat, of
 its owner's work-from-home setup, to `/output/entry.txt`:
 
-> One star. He stole my sunbeam for a desk, then ignored me on video calls
-> all day. I live here. He just pays rent.
+> One star. He stole my sunbeam for a desk, then spent all day talking to
+> a screen. I live here. He just pays rent.
 
 113 characters / 24 words — inside the gate's 1–130 character limit. The text
 is fixed and deterministic, so the grader's two runs produce the same entry.
